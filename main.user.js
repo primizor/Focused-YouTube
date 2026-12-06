@@ -94,6 +94,7 @@ const DESKTOP_BLOCK_LIST = [
   'html[hideSearchButton="true"] div.ytd-masthead>ytd-searchbox',
   'html[hideSearchButton="true"] div.ytd-masthead>#voice-search-button',
   'html[hideNotifications="true"] ytd-notification-topbar-button-renderer',
+  'grid-shelf-view-model:has(.shortsLockupViewModelHost)',
 ];
 
 const MOBILE_BLOCK_LIST = [
