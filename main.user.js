@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         Focused YouTube
 // @version      2026-8-30
-// @author       Kervyn
+// @author       Kervyn & Primizor
 // @description  Remove ads, shorts, and algorithmic suggestions on YouTube
-// @namespace    https://raw.githubusercontent.com/KervynH/Focused-YouTube/main/main.user.js
+// @namespace    https://raw.githubusercontent.com/primizor/Focused-YouTube/main/main.user.js
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=youtube.com
 // @match        *://*.youtube.com/*
 // @exclude      *://music.youtube.com/*
