@@ -78,6 +78,7 @@ const DESKTOP_BLOCK_LIST = [
   'html[hideRelatedVideos="true"] #secondary>div.circle',
   'html[hideRelatedVideos="true"] #related',
   'html[hideRelatedVideos="true"] .html5-endscreen',
+  'html[hideRelatedVideos="true"] .ytp-suggestion-set',
   'html[hidePlayNextButton="true"] a.ytp-next-button.ytp-button',
   'html[hidePlayNextButton="true"] a.ytp-prev-button.ytp-button',
   'html[hideLiveChat="true"] #chat',
