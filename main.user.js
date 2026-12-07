@@ -75,6 +75,7 @@ const DESKTOP_BLOCK_LIST = [
   // Homepage 
   'html[hideHomepage="true"] a:not(#logo)[href="/"]',
   'html[hideHomepage="true"] ytd-browse[page-subtype="home"]',
+  'a[title="Shorts"][aria-label="Shorts"][href="/shorts/"]',
 
   // Video Player
   'html[hideRelatedVideos="true"] #secondary>div.circle',
