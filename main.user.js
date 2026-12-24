@@ -69,6 +69,7 @@ const DESKTOP_BLOCK_LIST = [
   'a[href="/feed/explore"]',
   'html[hideShorts="true"] ytd-guide-section-renderer a[title="Shorts"]',
   'html[hideShorts="true"] ytd-mini-guide-entry-renderer[aria-label="Shorts"]',
+  'html[hideShorts="true"] a[href="/shorts/"]'
   'ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(4)',
   'ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(3)',
 
@@ -89,7 +90,7 @@ const DESKTOP_BLOCK_LIST = [
   'html[hideComments="true"] ytd-comments#comments',
   // '#movie_player button.ytp-button.ytp-share-button',
   // '#movie_player button.ytp-button.ytp-watch-later-button',
-  '.ytd-download-button-renderer.style-scope',
+  'html[hideShorts="true"] .ytd-download-button-renderer.style-scope',
 
   // Search
   'div.sbdd_a',
@@ -97,7 +98,7 @@ const DESKTOP_BLOCK_LIST = [
   'html[hideSearchButton="true"] div.ytd-masthead>ytd-searchbox',
   'html[hideSearchButton="true"] div.ytd-masthead>#voice-search-button',
   'html[hideNotifications="true"] ytd-notification-topbar-button-renderer',
-  'grid-shelf-view-model:has(.shortsLockupViewModelHost)',
+  'html[hideShorts="true"] grid-shelf-view-model:has(.shortsLockupViewModelHost)',
 ];
 
 const MOBILE_BLOCK_LIST = [
