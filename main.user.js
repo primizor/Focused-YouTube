@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Focused YouTube
-// @version      2026-12-06
+// @version      2026-12-24
 // @author       Kervyn & Primizor
 // @description  Remove ads, shorts, and algorithmic suggestions on YouTube
 // @namespace    https://raw.githubusercontent.com/primizor/Focused-YouTube/main/main.user.js
