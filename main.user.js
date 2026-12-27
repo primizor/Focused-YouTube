@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Focused YouTube
-// @version      2026-12-24
+// @version      2026-12-28
 // @author       Kervyn & Primizor
 // @description  Remove ads, shorts, and algorithmic suggestions on YouTube
 // @namespace    https://raw.githubusercontent.com/primizor/Focused-YouTube/main/main.user.js
@@ -69,7 +69,7 @@ const DESKTOP_BLOCK_LIST = [
   'a[href="/feed/explore"]',
   'html[hideShorts="true"] ytd-guide-section-renderer a[title="Shorts"]',
   'html[hideShorts="true"] ytd-mini-guide-entry-renderer[aria-label="Shorts"]',
-  'html[hideShorts="true"] a[href="/shorts/"]'
+  'html[hideShorts="true"] a[href="/shorts/"]',
   'ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(4)',
   'ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(3)',
 
